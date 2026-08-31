@@ -1,0 +1,6 @@
+{
+  "name": "Pavizham Oil and Foods Staff Management System",
+  "description": "Enterprise staff and employee management system for Pavizham Oil and Foods, featuring task tracking, meeting management, shift roster, leave approvals, overtime calculation, master credentials, and error rectifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
